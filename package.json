@@ -1,9 +1,9 @@
 {
   "private": true,
   "scripts": {
-    "build": "node init && next build",
-    "dev": "node init && next dev --turbopack",
-    "start": "node init && next start",
+    "build": "next build",
+    "dev": "next dev --turbopack",
+    "start": "next start",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
